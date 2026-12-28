@@ -34,6 +34,5 @@ The notebook installs its packages and downloads the weights (about 2 GB) from M
 | 5000 | 86.0 | 81.0 | over limit |
 | 6000 | 85.5 | 80.0 | over limit |
 | 7000 | 86.0 | 81.5 | over limit |
-Lengths are maximums; shorter documents are not padded up to them.
 
 Accuracy and F1 should match on the same setup. Speed and memory figures will vary.
