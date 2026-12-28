@@ -9,7 +9,7 @@ MambaArch.ipynb	Mamba built from scratch, trained on a small dataset
 Mamba_Pretrained.ipynb	Trains the models and compares them
 For_user_to_verify.ipynb	Loads the trained weights and reproduces the results, with no training
 Reproduce the results
-Open For_user_to_verify.ipynb in Google Colab.
+Open For_user_to_verify.ipynb in Google Colab(or in your local machine)
 Select a T4 GPU runtime.
 Keep RETRAIN = False and click Run all.
 
